@@ -1,3 +1,8 @@
+1. [Introduction](wiki/Introduction)
+2. [Common attributes](wiki/Common_attributes)
+
+
+
 # Introduction
 
 ## Software meta-model purpose
