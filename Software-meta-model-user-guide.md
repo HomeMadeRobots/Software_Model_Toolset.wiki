@@ -102,4 +102,37 @@ All the basic types are available within the Rhapsody profile Software_Data_Type
 
 _Enumerated_Data_Type_ allows to model a classifier used to represent non-numerical data which can take a finite number of values (such as mode, state, etc.). The values an Enumerated_Data_Type can take are modeled using _Enumerated_Data_Type_Enumeral_.
 
+## Array_Data_Type
+
+## Physical_Data_Type
+
+## Structured_Data_Type
+
+# Physical software architecture meta-model
+
+## PSWA_Package
+
+## Client_Server_Interface
+
+## Event_Interface
+
+## Component_Type
+
+## Component_Operation
+
+## Provider_Port
+
+## Requirer_Port
+
+## Root_Software_Composition
+
+## Component_Prototype
+
+## Assembly_Connector
+
+# Software detailed design meta-model
+
+## SDD_Package
+
+## Implementation_File
 
