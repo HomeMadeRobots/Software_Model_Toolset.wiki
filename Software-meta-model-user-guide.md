@@ -1,6 +1,8 @@
 1. [Introduction](#Introduction)
 2. [Common attributes](#Common_attributes)
 3. [Data type meta-model](#Data_type_meta_model)
+4. [Physical software architecture meta-model](#PSWAMM)
+5. [Software detailed design meta-model](#SDDMM)
 
 # Introduction <a name="Introduction"/> 
 
@@ -108,7 +110,7 @@ _Enumerated_Data_Type_ allows to model a classifier used to represent non-numeri
 
 ## Structured_Data_Type
 
-# Physical software architecture meta-model
+# Physical software architecture meta-model <a name="PSWAMM"/> 
 
 ## PSWA_Package
 
@@ -130,7 +132,7 @@ _Enumerated_Data_Type_ allows to model a classifier used to represent non-numeri
 
 ## Assembly_Connector
 
-# Software detailed design meta-model
+# Software detailed design meta-model <a name="SDDMM"/> 
 
 ## SDD_Package
 
