@@ -14,6 +14,8 @@ The meta-model is split in several parts&#x202f;:<br />
 &emsp;&mdash;&#x2005;the physical software architecture meta-model&#x202f;;<br />
 &emsp;&mdash;&#x2005;the software detailed design meta-model.
 
+It is a design meta-model (different from an implementation meta-model). It means that the meta-model is framework and programming language independant.
+
 ### Data type meta-model
 
 The data type meta-model is intended to be used to design any part of an embedded software.
