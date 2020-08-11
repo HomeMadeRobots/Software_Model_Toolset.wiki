@@ -97,26 +97,26 @@ TYP_1 | A _Software_Element_ that have the _Base_Data_Type_Ref_ attribute shall 
 ## Basic_Types
 
 The software meta-model provides pre-defined basic data types which represent the types that any micro-controller could natively handle.
-These basic data types are gathered in five sub-categories :
- — Basic_Boolean_Type :
-  — boolean ;
- — Basic_Floating_Point_Type :
-  — fp32,
-  — fp64 ;
- — Basic_Integer_Type :
-  — uint8,
-  — uint16,
-  — uint32,
-  — uint64,
-  — sint8,
-  — sint16,
-  — sint32,
-  — sint64 ;
- — Basic_Integer_Array_Type :
-  — uint8_array ;
- — Basic_Character_Type :
-  — character,
-  — characters_string.
+These basic data types are gathered in five sub-categories&#x202f;:<br />
+&emsp;&mdash;&#x2005;_Basic_Boolean_Type_&#x202f;:<br />
+&emsp;&emsp;&mdash;&#x2005;boolean&#x202f;;<br />
+&emsp;&mdash;&#x2005;_Basic_Floating_Point_Type_&#x202f;:<br />
+&emsp;&emsp;&mdash;&#x2005;fp32,<br />
+&emsp;&emsp;&mdash;&#x2005;fp64&#x202f;;<br />
+&emsp;&mdash;&#x2005;_Basic_Integer_Type_&#x202f;:<br />
+&emsp;&emsp;&mdash;&#x2005;uint8,<br />
+&emsp;&emsp;&mdash;&#x2005;uint16,<br />
+&emsp;&emsp;&mdash;&#x2005;uint32,<br />
+&emsp;&emsp;&mdash;&#x2005;uint64,<br />
+&emsp;&emsp;&mdash;&#x2005;sint8,<br />
+&emsp;&emsp;&mdash;&#x2005;sint16,<br />
+&emsp;&emsp;&mdash;&#x2005;sint32,<br />
+&emsp;&emsp;&mdash;&#x2005;sint64&#x202f;;<br />
+&emsp;&mdash;&#x2005;_Basic_Integer_Array_Type_&#x202f;:<br />
+&emsp;&emsp;&mdash;&#x2005;uint8_array&#x202f;;<br />
+&emsp;&mdash;&#x2005;_Basic_Character_Type_&#x202f;:<br />
+&emsp;&emsp;&mdash;&#x2005;character,<br />
+&emsp;&emsp;&mdash;&#x2005;characters_string.
 
 ### Usage with Rhapsody
 
