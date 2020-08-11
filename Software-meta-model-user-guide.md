@@ -97,6 +97,26 @@ TYP_1 | A _Software_Element_ that have the _Base_Data_Type_Ref_ attribute shall 
 ## Basic_Types
 
 The software meta-model provides pre-defined basic data types which represent the types that any micro-controller could natively handle.
+These basic data types are gathered in five sub-categories :
+ — Basic_Boolean_Type :
+  — boolean ;
+ — Basic_Floating_Point_Type :
+  — fp32,
+  — fp64 ;
+ — Basic_Integer_Type :
+  — uint8,
+  — uint16,
+  — uint32,
+  — uint64,
+  — sint8,
+  — sint16,
+  — sint32,
+  — sint64 ;
+ — Basic_Integer_Array_Type :
+  — uint8_array ;
+ — Basic_Character_Type :
+  — character,
+  — characters_string.
 
 ### Usage with Rhapsody
 
@@ -106,11 +126,102 @@ All the basic types are available within the Rhapsody profile Software_Data_Type
 
 _Enumerated_Data_Type_ allows to model a classifier used to represent non-numerical data which can take a finite number of values (such as mode, state, etc.). The values an Enumerated_Data_Type can take are modeled using _Enumerated_Data_Type_Enumeral_.
 
+### Attributes
+
+Enumerated_Data_Type has no specific attributes (only inherited from Software_Element).
+
+Enumerated_Data_Type_Enumeral has the following attributes :
+
+Attribute | Type | Description
+---|---|---
+_Name_ | String of characters | Name of the _Enumerated_Data_Type_Enumeral_.
+_Value_ | Unsigned integer | Numerical value associated to the _Enumerated_Data_Type_Enumeral_.
+_Description_ | String of characters | Description of the _Enumerated_Data_Type_Enumeral_.
+
+### Rules
+
+Rule ID | Rule description | Criticality
+---|---|---
+ENUM_1 | An _Enumerated_Data_Type_ shall aggregate at least one _Enumerated_Data_Type_Enumeral_. | Error
+ENUM_2 | An _Enumerated_Data_Type_ should aggregate at least two _Enumerated_Data_Type_Enumeral_. | Warning
+ENUM_3 | If at least one _Enumerated_Data_Type_Enumeral_ of an _Enumerated_Data_Type_ has a _Value_, all the _Enumerated_Data_Type_Enumerals_ of this _Enumerated_Data_Type_ shall have a _Value_. | Error
+ENUM_4 | If not empty, the _Value_ of an _Enumerated_Data_Type_Enumeral_ shall be a positive integer. | Error
+ENUM_5 | If not empty, the _Value_ of an _Enumerated_Data_Type_Enumeral_ shall be unique among the Value of the _Enumerated_Data_Type_Enumerals_ of a given _Enumerated_Data_Type_. | Error
+ENUM_6 | The Description of an _Enumerated_Data_Type_Enumeral_ shall be fulfilled. | Information
+ENUM_7 | The _Name_ of an _Enumerated_Data_Type_Enumeral_ is a string of characters. Allowed characters are a to z, A to Z, 0 to 9 and underscore. It shall begin with a letter. | Error
+
+### Usage with Rhapsody
+
 ## Array_Data_Type
+
+Array_Data_Type allows to model a classifier used to represent data which is a set of an existing classifier.
+
+### Attributes
+
+Array_Data_Type has the following specific attributes :
+
+Attribute | Type | Description
+---|---|---
+_Multiplicity_ | Unsigned integer | Size of the array.
+_Base_Data_Type_Ref_ | Data_Type (ref.) | Reference to the existing classifier which is the base of the array.
+
+### Rules
+
+Rule ID | Rule description | Criticality
+---|---|---
+ARR_1 | The _Multiplicity_ of an _Array_Data_Type_ shall be a strictly positive integer value. | Error
+ARR_2 | The _Multiplicity_ of an _Array_Data_Type_ should be greater than 1. | Warning
+ARR_3 | An _Array_Data_Type_ shall not reference itself. | Error
+
+### Usage with Rhapsody
 
 ## Physical_Data_Type
 
+Physical_Data_Type allows to model a classifier used to model a data that represents a physical parameter (temperature, speed, etc.).
+
+### Attributes
+
+Attribute | Type | Description
+---|---|---
+_Resolution_ | Decimal |
+_Offset_ | Decimal |
+_Unit_ | String of characters| Unit of a data modeled using the Physical_Data_Type.
+_Base_Data_Type_Ref_ | Basic_Integer_Type (ref.) | Reference to the type of the software variable representing the physical parameter.
+
+### Rules
+
+Rule ID | Rule description | Criticality
+---|---|---
+PHY_1 | The _Resolution_ of a _Physical_Data_Type_ shall be set to a non-null decimal value. | Error
+PHY_2 | The _Unit_ of a _Physical_Data_Type_ shall be set. | Warning
+PHY_3 | The _Base_Data_Type_Ref_ of a _Physical_Data_Type_ shall be a _Basic_Integer_Type_. | Error
+PHY_4 | The _Offset_ of a _Physical_Data_Type_ shall be set to a decimal value. | Error
+
+### Usage with Rhapsody
+
 ## Structured_Data_Type
+
+Structured_Data_Type allows to model a classifier used to model a data which is a set of various existing classifiers.
+
+### Attributes
+
+Structured _Data_Type has no specific attributes (only inherited from Software_Element).
+
+Structured_Data_Type_Field has the following specific attributes :
+
+Attribute | Type | Description
+---|---|---
+_Base_Data_Type_Ref_ | Data_Type (ref.) | Reference to an existing classifier.
+
+### Rules
+
+Rule ID | Rule description | Criticality
+---|---|---
+STRUC_1 | A _Structured_Data_Type_ shall aggregate at least one _Structured_Data_Type_Field_. | Error
+STRUC_2 | A _Structured_Data_Type_ should aggregate at least two _Structured_Data_Type_Fields_. | Warning
+STRUC_3 | A _Structured_Data_Type_Field_ shall not reference its owner.  | Error
+
+### Usage with Rhapsody
 
 # Physical software architecture meta-model <a name="PSWAMM"/> 
 
